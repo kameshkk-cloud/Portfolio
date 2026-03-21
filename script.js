@@ -120,7 +120,7 @@ document.addEventListener('mousemove', e => {
     requestAnimationFrame(trailLoop);
 })();
 
-document.querySelectorAll('a, button, .btn, .skill-tag, .project-showcase, .skill-card, .contact-card, .education-card, .github-card, .about-info-item, .gh-stat, .orbit-dot, .edu-highlights span, .marquee-item').forEach(el => {
+document.querySelectorAll('a, button, .btn, .skill-tag, .project-showcase, .skill-card, .contact-card, .education-card, .cert-card, .training-card, .training-bullet, .about-info-item, .orbit-dot, .edu-highlights span, .marquee-item').forEach(el => {
     el.addEventListener('mouseenter', () => cursorEl.classList.add('hovering'));
     el.addEventListener('mouseleave', () => cursorEl.classList.remove('hovering'));
 });
@@ -171,7 +171,7 @@ window.addEventListener('scroll', () => {
 
 // ===== TYPEWRITER =====
 const twEl = document.getElementById('typewriter');
-const phrases = window._portfolioPhrases || ['Cloud Infrastructure.', 'AWS Solutions.', 'CI/CD Pipelines.', 'Smart IoT Systems.', 'Automated DevOps.'];
+const phrases = window._portfolioPhrases || ['Cloud Infrastructure.', 'AWS Solutions.', 'CI/CD Pipelines.', 'Linux Servers.', 'DevOps Automation.'];
 let pi = 0, ci = 0, deleting = false;
 
 (function typewrite() {
@@ -185,7 +185,7 @@ let pi = 0, ci = 0, deleting = false;
 
 // ===== HERO BADGE ROTATION =====
 const badge = document.getElementById('heroBadgeText');
-const roles = ['Open to Cloud & DevOps Roles', 'AWS Certified Trainee', 'Linux Administrator', 'Python Developer', 'IoT & ML Engineer'];
+const roles = ['Open to Cloud & DevOps Roles', 'AWS Cloud Trainee', 'Linux Administrator', 'DevOps Intern @ Besant Technologies', 'Networking Enthusiast'];
 let ri = 0;
 setInterval(() => {
     ri = (ri + 1) % roles.length;

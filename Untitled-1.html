@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -393,7 +392,6 @@
         }
     </style>
 </head>
-
 <body>
     <!-- Header -->
     <header>
@@ -411,8 +409,7 @@
     <!-- Hero Section -->
     <section class="hero">
         <h1>Full Stack Developer & Tech Enthusiast</h1>
-        <p>Creating beautiful, functional digital experiences. I specialize in building scalable web applications with
-            modern technologies.</p>
+        <p>Creating beautiful, functional digital experiences. I specialize in building scalable web applications with modern technologies.</p>
         <div class="cta-buttons">
             <a href="#projects" class="btn btn-primary">View My Work</a>
             <a href="#contact" class="btn btn-secondary">Get In Touch</a>
@@ -425,11 +422,8 @@
             <h2>About Me</h2>
             <div class="about-content">
                 <div class="about-text">
-                    <p>I'm a passionate developer with expertise in building web applications that solve real-world
-                        problems. With experience in both frontend and backend technologies, I create seamless user
-                        experiences backed by robust systems.</p>
-                    <p>When I'm not coding, you'll find me exploring new technologies, contributing to open source, or
-                        sharing knowledge with the developer community.</p>
+                    <p>I'm a passionate developer with expertise in building web applications that solve real-world problems. With experience in both frontend and backend technologies, I create seamless user experiences backed by robust systems.</p>
+                    <p>When I'm not coding, you'll find me exploring new technologies, contributing to open source, or sharing knowledge with the developer community.</p>
                     <div class="about-highlights">
                         <div class="highlight">
                             <strong>2+ Years</strong>
@@ -496,8 +490,7 @@
                     <div class="project-image">🌐</div>
                     <div class="project-content">
                         <h3>Project One</h3>
-                        <p>A modern web application built with React and Node.js. Features real-time updates, user
-                            authentication, and a beautiful UI.</p>
+                        <p>A modern web application built with React and Node.js. Features real-time updates, user authentication, and a beautiful UI.</p>
                         <div class="project-links">
                             <a href="#">Live Demo</a>
                             <a href="#">GitHub</a>
@@ -509,8 +502,7 @@
                     <div class="project-image">📱</div>
                     <div class="project-content">
                         <h3>Project Two</h3>
-                        <p>A full-stack application showcasing API design and database optimization. Handles thousands
-                            of requests efficiently.</p>
+                        <p>A full-stack application showcasing API design and database optimization. Handles thousands of requests efficiently.</p>
                         <div class="project-links">
                             <a href="#">Live Demo</a>
                             <a href="#">GitHub</a>
@@ -522,8 +514,7 @@
                     <div class="project-image">⚙️</div>
                     <div class="project-content">
                         <h3>Project Three</h3>
-                        <p>A tool that automates workflows and improves productivity. Built with Python backend and
-                            modern frontend.</p>
+                        <p>A tool that automates workflows and improves productivity. Built with Python backend and modern frontend.</p>
                         <div class="project-links">
                             <a href="#">Live Demo</a>
                             <a href="#">GitHub</a>
@@ -568,7 +559,7 @@
         // Add scroll effect to header
         let lastScrollTop = 0;
         const header = document.querySelector('header');
-
+        
         window.addEventListener('scroll', () => {
             const scrollTop = window.pageYOffset;
             if (scrollTop > 100) {
@@ -580,96 +571,124 @@
         });
     </script>
 </body>
-
 </html>
-My work combines AI models, automation, and infrastructure to create scalable and
-efficient solutions. I focus on learning by building and shipping real projects.
-</p>
-</div>
-</section>
-
-{/* Skills */}
-<section id="skills" className="max-w-6xl mx-auto px-6 py-16">
-    <h3 className="text-2xl font-bold mb-10">Core Skills</h3>
-
-    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <SkillCard title="Cloud & DevOps" items={[ "AWS EC2" , "IAM (Users, Roles, Policies)" , "VPC Fundamentals"
-            , "Cloud Networking Basics" , "Linux Server Deployment" ]} />
-
-        <SkillCard title="Programming" items={[ "Python (Automation & ML)" , "MATLAB (Image Processing)"
-            , "Java Fundamentals" ]} />
-
-        <SkillCard title="AI & ML" items={[ "GAN Models" , "Predictive Modeling" , "Image Preprocessing"
-            , "Sensor Data Analysis" ]} />
-
-        <SkillCard title="Operating Systems" items={[ "Linux CLI" , "Ubuntu" , "Windows PowerShell" ]} />
-
-        <SkillCard title="Tools" items={[ "Git & GitHub" , "VS Code" , "MobaXterm" , "Jupyter Notebook" ]} />
-    </div>
-</section>
-
-{/* Projects */}
-<section id="projects" className="bg-slate-900 border-y border-slate-800">
-    <div className="max-w-6xl mx-auto px-6 py-16">
-        <h3 className="text-2xl font-bold mb-10">Projects</h3>
-
-        <div className="grid md:grid-cols-2 gap-10">
-            <ProjectCard title="AI Smart Fire Protection System"
-                desc="AI-based fire risk monitoring using environmental sensors and predictive ML models with real-time alerting."
-                tech="Python • Machine Learning • Sensors • Data Processing" />
-
-            <ProjectCard title="AI Crop & Fertilizer Recommendation"
-                desc="Predictive system recommending optimal crops and fertilizer dosage using soil and environmental data."
-                tech="Python • ML Models • Data Analysis" />
-
-            <ProjectCard title="Dorsal Vein Authentication System"
-                desc="Biometric authentication using dorsal vein patterns with GAN-based feature extraction and image processing."
-                tech="MATLAB • GAN • Computer Vision" />
-
-            <ProjectCard title="NOVA Intelligent AI Assistant (In Progress)"
-                desc="Voice-controlled AI assistant for desktop automation, system monitoring, and intelligent interactions."
-                tech="Python • AI APIs • Speech Processing • Automation" />
+            My work combines AI models, automation, and infrastructure to create scalable and
+            efficient solutions. I focus on learning by building and shipping real projects.
+          </p>
         </div>
-    </div>
-</section>
+      </section>
 
-{/* Contact */}
-<section id="contact" className="max-w-6xl mx-auto px-6 py-16">
-    <h3 className="text-2xl font-bold mb-6">Contact</h3>
-    <div className="space-y-3 text-slate-400">
-        <p>Email: your-email@example.com</p>
-        <p>LinkedIn: linkedin.com/in/your-profile</p>
-        <p>GitHub: github.com/your-username</p>
-    </div>
-</section>
+      {/* Skills */}
+      <section id="skills" className="max-w-6xl mx-auto px-6 py-16">
+        <h3 className="text-2xl font-bold mb-10">Core Skills</h3>
 
-{/* Footer */}
-<footer className="border-t border-slate-800 text-center py-6 text-slate-500 text-sm">
-    © {new Date().getFullYear()} Kamesh Kumar. All rights reserved.
-</footer>
-</div>
-);
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <SkillCard title="Cloud & DevOps" items={[
+            "AWS EC2",
+            "IAM (Users, Roles, Policies)",
+            "VPC Fundamentals",
+            "Cloud Networking Basics",
+            "Linux Server Deployment"
+          ]} />
+
+          <SkillCard title="Programming" items={[
+            "Python (Automation & ML)",
+            "MATLAB (Image Processing)",
+            "Java Fundamentals"
+          ]} />
+
+          <SkillCard title="AI & ML" items={[
+            "GAN Models",
+            "Predictive Modeling",
+            "Image Preprocessing",
+            "Sensor Data Analysis"
+          ]} />
+
+          <SkillCard title="Operating Systems" items={[
+            "Linux CLI",
+            "Ubuntu",
+            "Windows PowerShell"
+          ]} />
+
+          <SkillCard title="Tools" items={[
+            "Git & GitHub",
+            "VS Code",
+            "MobaXterm",
+            "Jupyter Notebook"
+          ]} />
+        </div>
+      </section>
+
+      {/* Projects */}
+      <section id="projects" className="bg-slate-900 border-y border-slate-800">
+        <div className="max-w-6xl mx-auto px-6 py-16">
+          <h3 className="text-2xl font-bold mb-10">Projects</h3>
+
+          <div className="grid md:grid-cols-2 gap-10">
+            <ProjectCard
+              title="AI Smart Fire Protection System"
+              desc="AI-based fire risk monitoring using environmental sensors and predictive ML models with real-time alerting."
+              tech="Python • Machine Learning • Sensors • Data Processing"
+            />
+
+            <ProjectCard
+              title="AI Crop & Fertilizer Recommendation"
+              desc="Predictive system recommending optimal crops and fertilizer dosage using soil and environmental data."
+              tech="Python • ML Models • Data Analysis"
+            />
+
+            <ProjectCard
+              title="Dorsal Vein Authentication System"
+              desc="Biometric authentication using dorsal vein patterns with GAN-based feature extraction and image processing."
+              tech="MATLAB • GAN • Computer Vision"
+            />
+
+            <ProjectCard
+              title="NOVA Intelligent AI Assistant (In Progress)"
+              desc="Voice-controlled AI assistant for desktop automation, system monitoring, and intelligent interactions."
+              tech="Python • AI APIs • Speech Processing • Automation"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="max-w-6xl mx-auto px-6 py-16">
+        <h3 className="text-2xl font-bold mb-6">Contact</h3>
+        <div className="space-y-3 text-slate-400">
+          <p>Email: your-email@example.com</p>
+          <p>LinkedIn: linkedin.com/in/your-profile</p>
+          <p>GitHub: github.com/your-username</p>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-slate-800 text-center py-6 text-slate-500 text-sm">
+        © {new Date().getFullYear()} Kamesh Kumar. All rights reserved.
+      </footer>
+    </div>
+  );
 }
 
 function SkillCard({ title, items }) {
-return (
-<div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-lg">
-    <h4 className="font-semibold mb-4 text-cyan-400">{title}</h4>
-    <ul className="space-y-2 text-slate-400 text-sm">
+  return (
+    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-lg">
+      <h4 className="font-semibold mb-4 text-cyan-400">{title}</h4>
+      <ul className="space-y-2 text-slate-400 text-sm">
         {items.map((item, i) => (
-        <li key={i}>• {item}</li>
+          <li key={i}>• {item}</li>
         ))}
-    </ul>
-</div>
-);
+      </ul>
+    </div>
+  );
 }
 
 function ProjectCard({ title, desc, tech }) {
-return (
-<div className="bg-slate-950 border border-slate-800 rounded-2xl p-6 shadow-lg hover:shadow-cyan-500/10 transition">
-    <h4 className="text-lg font-semibold mb-3">{title}</h4>
-    <p className="text-slate-400 text-sm leading-relaxed">{desc}</p>
-    <p className="mt-4 text-xs text-cyan-400">{tech}</p>
-</div>
-);
+  return (
+    <div className="bg-slate-950 border border-slate-800 rounded-2xl p-6 shadow-lg hover:shadow-cyan-500/10 transition">
+      <h4 className="text-lg font-semibold mb-3">{title}</h4>
+      <p className="text-slate-400 text-sm leading-relaxed">{desc}</p>
+      <p className="mt-4 text-xs text-cyan-400">{tech}</p>
+    </div>
+  );
 }
